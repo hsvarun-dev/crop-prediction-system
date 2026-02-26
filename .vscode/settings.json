@@ -1,8 +1,8 @@
 {
     "workbench.colorCustomizations": {
-        "activityBar.activeBackground": "#93e6fc",
+        "activityBar.activeBackground": "#8d4a1a",
         "activityBar.activeBorder": "#fa45d4",
-        "activityBar.background": "#93e6fc",
+        "activityBar.background": "#167078",
         "activityBar.foreground": "#15202b",
         "activityBar.inactiveForeground": "#15202b99",
         "activityBarBadge.background": "#fa45d4",
@@ -19,5 +19,5 @@
         "titleBar.inactiveForeground": "#15202b99"
     },
     "peacock.color": "#61dafb",
-    "window.title": "Crop Prediction Project Tushar"
+    "window.title": "Crop Prediction Project"
 }
